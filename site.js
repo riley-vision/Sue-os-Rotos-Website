@@ -44,13 +44,14 @@
     if (e.key === 'Escape') { menu.open = false; menu.querySelector('summary').focus(); }
   });
 
-  // ── Fundraiser ────────────────────────────────────────────
+  // ── Fundraiser (home page only) ───────────────────────────
+  var fund = $('#fund');
   var goal = Number(site.goal) || 0;
   var raised = Math.max(0, Number(site.raised) || 0);
   var url = String(site.donateUrl || '').trim();
   var live = /^https:\/\//i.test(url);
 
-  if (goal > 0) {
+  if (fund && goal > 0) {
     var level = Math.min(1, raised / goal);
     if (raised > 0) level = Math.max(0.05, level);
     $('.paleta').classList.add('meter');
@@ -60,12 +61,12 @@
     $('#total').textContent = es
       ? money(raised) + ' de ' + money(goal) + ' recaudados'
       : money(raised) + ' raised of ' + money(goal);
-  } else if (live) {
+  } else if (fund && live) {
     $('#total').hidden = true;
   }
 
   var uses = (site.uses || []).filter(function (u) { return u && (es ? u.es : u.en); });
-  if (uses.length) {
+  if (fund && uses.length) {
     var list = $('#uses');
     uses.forEach(function (u) {
       var li = document.createElement('li');
@@ -83,7 +84,7 @@
     list.hidden = false;
   }
 
-  if (live) {
+  if (fund && live) {
     all('[data-donate]').forEach(function (a) {
       a.href = url;
       a.textContent = es ? 'Donar' : 'Donate';
@@ -115,13 +116,13 @@
 
   // ── Phone donate bar: appears when no other donate button is in view ──
   var bar = $('#bar');
-  if ('IntersectionObserver' in window) {
+  if (bar && 'IntersectionObserver' in window) {
     var seen = new Set();
     var io = new IntersectionObserver(function (items) {
       items.forEach(function (i) { i.isIntersecting ? seen.add(i.target) : seen.delete(i.target); });
       bar.classList.toggle('show', seen.size === 0);
     });
     io.observe($('.give'));
-    io.observe($('#fund'));
+    io.observe(fund);
   }
 })();

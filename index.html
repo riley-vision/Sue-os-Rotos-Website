@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-es="es/">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,23 +32,23 @@
 <header class="top">
   <nav class="links" aria-label="Main">
     <a href="#story">Story</a>
-    <a href="#cast">Cast</a>
-    <a href="#press">Crew &amp; press kit</a>
+    <a href="#cast">Cast &amp; crew</a>
     <a href="#fund">Fundraiser</a>
+    <a href="press/">Press</a>
   </nav>
   <details class="menu">
     <summary>Menu</summary>
     <nav aria-label="Main">
       <a href="#story">Story</a>
-      <a href="#cast">Cast</a>
-      <a href="#press">Crew &amp; press kit</a>
+      <a href="#cast">Cast &amp; crew</a>
       <a href="#fund">Fundraiser</a>
+      <a href="press/">Press</a>
     </nav>
   </details>
   <div class="tools">
     <div class="lang" role="group" aria-label="Language">
-      <a href="./" data-lang="en" lang="en" hreflang="en" aria-label="English" aria-current="true" >EN</a>
-      <a href="es/" data-lang="es" lang="es" hreflang="es" aria-label="Español" >ES</a>
+      <a href="./" data-lang="en" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a>
+      <a href="es/" data-lang="es" lang="es" hreflang="es" aria-label="Español">ES</a>
     </div>
     <button type="button" class="mode" id="mode" aria-label="Dark mode" aria-pressed="false">
       <svg class="day" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
@@ -86,7 +86,7 @@
     <div class="in">
       <h2>Help us premiere in 2027</h2>
       <div>
-        <p class="pitch">The film is finished. Your donation helps us bring it to an audience in 2027.</p>
+        <p class="pitch">The film is finished—now help us amplify its voice. Your support brings this story to audiences in 2027 and honors the people who don’t always get to tell their own.</p>
         <ul class="uses" id="uses" hidden></ul>
         <p class="soon" id="soon">Donations open soon.</p>
         <div id="ready" hidden>
@@ -116,13 +116,13 @@
     </div>
   </section>
 
-  <section class="wall press" id="press">
+  <section class="wall credits" id="crew">
     <div class="in">
       <div>
         <h2>Crew</h2>
         <dl class="crew">
           <div><dt>Written and directed by</dt><dd>Jair Ivan Mejia</dd></div>
-          <div><dt>Produced by</dt><dd>Alexia Neal, Malachi Johnson, Riley Linch</dd></div>
+          <div><dt>Produced by</dt><dd>Alexia&nbsp;Neal, Malachi&nbsp;Johnson, Riley&nbsp;Linch</dd></div>
           <div><dt>Director of photography</dt><dd>Parker Suddock</dd></div>
           <div><dt>Production designer</dt><dd>Nala Jackson</dd></div>
           <div><dt>Costume designer</dt><dd>Julia Harley</dd></div>
@@ -131,34 +131,21 @@
           <div><dt>Original score by</dt><dd>Luis Anthony Serna</dd></div>
         </dl>
       </div>
-      <div>
-        <h2>Press kit</h2>
-        <ul class="rows">
-          <li><b>Poster</b><span><a href="press/SuenosRotos_Poster.jpg" download aria-label="Download the poster, JPG">JPG</a></span></li>
-          <li><b>Logo</b><span><a href="press/SuenosRotos_Logo.svg" download aria-label="Download the logo, SVG">SVG</a> <a href="press/SuenosRotos_Logo.png" download aria-label="Download the logo, PNG">PNG</a></span></li>
-          <li><b>Cracked logo</b><span><a href="press/SuenosRotos_Logo_Cracked.svg" download aria-label="Download the cracked logo, SVG">SVG</a> <a href="press/SuenosRotos_Logo_Cracked.png" download aria-label="Download the cracked logo, PNG">PNG</a></span></li>
-          <!-- To add a file: put it in the press folder, then copy one of the lines above and change its name.
-          <li><b>Film stills</b><span><a href="press/SuenosRotos_Stills.zip" download>ZIP</a></span></li>
-          -->
-          <li><b>Runtime</b><span>8:28</span></li>
-          <li><b>Genre</b><span>Drama</span></li>
-          <li><b>Languages</b><span>Spanish, English</span></li>
-          <li><b>Country</b><span>United States</span></li>
-          <li><b>Format</b><span>Digital, color, 2.39:1</span></li>
-          <li><b>DCP</b><span>Available</span></li>
-          <li><b>Completed</b><span>December 2026</span></li>
-        </ul>
-        <p class="contact" data-email hidden>Screeners and interviews: <a href="#press"></a></p>
-      </div>
       <img src="images/poster.webp" width="800" height="1185" loading="lazy" alt="Sueños Rotos poster: Benito stands at his paleta cart under a striped umbrella, beside glass soda bottles">
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <p>A student film made at Scottsdale Community College.</p>
-  <p data-email hidden>Press: <a href="#press"></a></p>
-  <p data-instagram hidden>Instagram: <a href="#press"></a></p>
+  <div>
+    <p>Spring 2026 Capstone Film of the <a href="https://www.scottsdalecc.edu/ssft">Scottsdale School of Film+Theatre</a></p>
+    <p>© 2026 Sueños Rotos</p>
+  </div>
+  <div>
+    <p><a href="press/">Press kit</a></p>
+    <p data-email hidden>Contact: <a href="press/"></a></p>
+    <p data-instagram hidden>Instagram: <a href="press/"></a></p>
+  </div>
 </footer>
 
 <div class="bar" id="bar"><a class="btn" data-donate href="#fund">Help us premiere</a></div>

@@ -1,7 +1,12 @@
 # Sueños Rotos website
 
-The website for the short film *Sueños Rotos*: part press kit, part fundraiser for the 2027 premiere.
-English is at `/` and Spanish is at `/es/`. It is plain HTML, CSS and JavaScript, so there is nothing to install.
+The website for the short film *Sueños Rotos*: a home page with the fundraiser for the 2027 premiere, and a separate press kit.
+It is plain HTML, CSS and JavaScript, so there is nothing to install.
+
+| Page | English | Spanish |
+|---|---|---|
+| Home | `index.html` | `es/index.html` |
+| Press kit | `press/index.html` | `es/prensa/index.html` |
 
 ## Everyday updates: `config.js`
 
@@ -19,11 +24,12 @@ Anything left empty stays hidden.
 
 ## Changing words
 
-English text is in `index.html` and Spanish text is in `es/index.html`. Change both.
+Change the English page and its Spanish match (see the table above).
+Crew credits and the synopsis appear on both the home page and the press kit, so change them in all four files.
 
 ## Adding press files
 
-Put the file in `press/`, then copy one of the press kit lines in both pages. There is a commented example for film stills.
+Put the file in `press/`, then copy one of the download lines in both press kit pages. There is a commented example for film stills.
 `press/SuenosRotos_Poster.jpg` is 1350 × 2000 pixels. Replace it with the print-size poster, using the same name.
 
 ## Hosting
@@ -31,4 +37,4 @@ Put the file in `press/`, then copy one of the press kit lines in both pages. Th
 The site is live at https://suenosrotos.com through GitHub Pages. Every push to `main` updates it, usually within a few minutes.
 
 - Keep the `CNAME` file. It connects the domain to this repository.
-- If the domain ever changes, replace `https://suenosrotos.com` near the top of both pages.
+- If the domain ever changes, replace `https://suenosrotos.com` near the top of all four pages.
