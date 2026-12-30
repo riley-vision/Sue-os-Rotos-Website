@@ -197,8 +197,14 @@ h2 { font-size: clamp(48px, 7vw, 100px); }
 .people h2 { margin-bottom: 34px; }
 .people .crew { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 40px; }
 
-/* On very wide screens, keep the top bar and footer in line with the wall. */
+/* On very wide screens, keep the top bar, footer and Benito in line with the wall. */
 @media (min-width: 1441px) {
+  /* Benito's arm runs off the edge of the photo. Once he stands clear of the
+     window's edge, this outline rounds the sleeve so the cut doesn't show. */
+  .benito {
+    right: min(100% - 1440px, (100% - 1440px) / 2 + 44px);
+    clip-path: path('M0 0H475V296L456 298C463 320 467 352 467 391C467 415 466 435 465 448C465 456 470 460 470 470C471 490 471 515 468 537L464 541C463 560 457 578 446 607L475 640V788H0Z');
+  }
   .top, .foot { padding-left: calc((100vw - 1440px) / 2 + 44px); padding-right: calc((100vw - 1440px) / 2 + 44px); }
 }
 
