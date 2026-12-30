@@ -26,6 +26,7 @@ Anything left empty stays hidden.
 
 Change the English page and its Spanish match (see the table above).
 Crew credits and the synopsis appear on both the home page and the press kit, so change them in all four files.
+On the home page, the longer list of names sits behind the "More cast & crew" button.
 
 ## Adding press files
 
