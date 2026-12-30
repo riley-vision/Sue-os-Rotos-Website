@@ -32,6 +32,11 @@ Crew credits and the synopsis appear on both the home page and the press kit, so
 Put the file in `press/`, then copy one of the download lines in both press kit pages. There is a commented example for film stills.
 `press/SuenosRotos_Poster.jpg` is 1350 × 2000 pixels. Replace it with the print-size poster, using the same name.
 
+## Changing the design
+
+Browsers keep a saved copy of `styles.css`, `site.js`, `start.js` and the share pictures. After changing one of them, raise the number after `?v=` on its link in all four pages (for example `styles.css?v=2` becomes `styles.css?v=3`). Otherwise visitors can get a new page with the old design.
+Changes to words or `config.js` don't need this.
+
 ## Hosting
 
 The site is live at https://suenosrotos.com through GitHub Pages. Every push to `main` updates it, usually within a few minutes.
