@@ -26,9 +26,9 @@ English text is in `index.html` and Spanish text is in `es/index.html`. Change b
 Put the file in `press/`, then copy one of the press kit lines in both pages. There is a commented example for film stills.
 `press/SuenosRotos_Poster.jpg` is 1350 × 2000 pixels. Replace it with the print-size poster, using the same name.
 
-## Putting it online
+## Hosting
 
-1. Push to GitHub and merge into `main`.
-2. In the repository, go to **Settings → Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`.
-3. Once you have the address, add it in front of the preview image in both pages, or links shared on social media may not show a picture:
-   `<meta property="og:image" content="https://YOUR-ADDRESS/images/share-en.jpg">` (and `share-es.jpg` in `es/index.html`).
+The site is live at https://suenosrotos.com through GitHub Pages. Every push to `main` updates it, usually within a few minutes.
+
+- Keep the `CNAME` file. It connects the domain to this repository.
+- If the domain ever changes, replace `https://suenosrotos.com` near the top of both pages.
