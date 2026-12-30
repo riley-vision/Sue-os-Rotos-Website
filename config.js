@@ -8,12 +8,13 @@ window.SITE = {
   // While this is empty, the site says "Donations open soon".
   donateUrl: "",
 
-  // The name donors will recognize, for example "Seed&Spark".
-  platformName: "",
+  // The name donors will recognize. Shown before and after the fundraiser opens.
+  platformName: "Seed&Spark",
 
   // Fundraiser totals, in dollars. No $ signs or commas.
-  // The paleta fills up as "raised" gets closer to "goal".
-  goal: 0,
+  // Before donateUrl is filled in, the site just shows the goal. After that,
+  // the paleta fills up as "raised" gets closer to "goal".
+  goal: 6000,
   raised: 0,
 
   // What the money covers. Remove the // in front of a line to use it.
@@ -24,6 +25,6 @@ window.SITE = {
   ],
 
   // Shown in the footer and press kit.
-  pressEmail: "",
+  pressEmail: "info@suenosrotos.com",
   instagram: "", // just the name, without the @
 };

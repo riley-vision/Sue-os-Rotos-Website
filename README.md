@@ -15,8 +15,8 @@ Open `config.js`, change the values between the quotes, save, and push.
 | Setting | What it does |
 |---|---|
 | `donateUrl` | Your donation page. Until it is filled in, the site says "Donations open soon". |
-| `platformName` | Tells donors where they will finish, for example "Seed&Spark". |
-| `goal`, `raised` | Fills the paleta. Update `raised` by hand as donations come in. |
+| `platformName` | The donation platform's name, shown before and after the fundraiser opens. |
+| `goal`, `raised` | Before `donateUrl` is filled in, the site shows the goal. After that, they fill the paleta. Update `raised` by hand as donations come in. |
 | `uses` | The painted price list of what the money covers. |
 | `pressEmail`, `instagram` | Shown in the footer and press kit. |
 

@@ -51,7 +51,7 @@
   var url = String(site.donateUrl || '').trim();
   var live = /^https:\/\//i.test(url);
 
-  if (fund && goal > 0) {
+  if (fund && goal > 0 && live) {
     var level = Math.min(1, raised / goal);
     if (raised > 0) level = Math.max(0.05, level);
     $('.paleta').classList.add('meter');
@@ -63,6 +63,13 @@
       : money(raised) + ' raised of ' + money(goal);
   } else if (fund && live) {
     $('#total').hidden = true;
+  } else if (fund && goal > 0) {
+    // Not open yet: keep the paleta whole and show the goal.
+    $('#total').appendChild(document.createElement('br'));
+    $('#total').append((es ? 'Meta: ' : 'Goal: ') + money(goal));
+  }
+  if (fund && !live && site.platformName) {
+    $('#soon').textContent = (es ? 'Los donativos abren pronto en ' : 'Donations open soon on ') + site.platformName + '.';
   }
 
   var uses = (site.uses || []).filter(function (u) { return u && (es ? u.es : u.en); });
